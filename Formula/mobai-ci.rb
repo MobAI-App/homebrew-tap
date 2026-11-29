@@ -9,7 +9,7 @@
 class MobaiCi < Formula
   desc "Run MobAI mobile UI tests on simulators, emulators and devices"
   homepage "https://github.com/MobAI-App/mobai-ci"
-  version "0.18.7"
+  version "0.18.8"
   license :cannot_represent
 
   livecheck do
@@ -19,23 +19,23 @@ class MobaiCi < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/MobAI-App/mobai-ci/releases/download/v0.18.7/mobai-ci_0.18.7_darwin_arm64.tar.gz"
-      sha256 "fe637dc2f9ff8aebecce21c412934855c5f6b7e129643272ecbe7a814056d7bf"
+      url "https://github.com/MobAI-App/mobai-ci/releases/download/v0.18.8/mobai-ci_0.18.8_darwin_arm64.tar.gz"
+      sha256 "b809284aef2db0fe449d98d7022b2ec4553167be9cb54f3f5dda52e84663b6c2"
     end
     on_intel do
-      url "https://github.com/MobAI-App/mobai-ci/releases/download/v0.18.7/mobai-ci_0.18.7_darwin_amd64.tar.gz"
-      sha256 "729f27e2300cde3bf37831069d213e83da88b23d67ca6a352a958c37c919d6b2"
+      url "https://github.com/MobAI-App/mobai-ci/releases/download/v0.18.8/mobai-ci_0.18.8_darwin_amd64.tar.gz"
+      sha256 "238220b8ff0395ae8e15533922f6e71ad05132e5501350a2a4c6ddaf14d86083"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/MobAI-App/mobai-ci/releases/download/v0.18.7/mobai-ci_0.18.7_linux_arm64.tar.gz"
-      sha256 "e8c6af13cc14acae8119aa55305ede3948853b0a5ecfb924fa2050aa3f0bcc47"
+      url "https://github.com/MobAI-App/mobai-ci/releases/download/v0.18.8/mobai-ci_0.18.8_linux_arm64.tar.gz"
+      sha256 "f1f66cb5eed2d73e5e6aa02a4e16c78f1419ef7d1fd82f94ef0cfa268a2d8009"
     end
     on_intel do
-      url "https://github.com/MobAI-App/mobai-ci/releases/download/v0.18.7/mobai-ci_0.18.7_linux_amd64.tar.gz"
-      sha256 "2522ad155166c4d40df3af8c6dbf42af268aaab2adacb4a2d5b86739b00a8422"
+      url "https://github.com/MobAI-App/mobai-ci/releases/download/v0.18.8/mobai-ci_0.18.8_linux_amd64.tar.gz"
+      sha256 "d78a8a41e87f7dd16468b8dbcb8c9bc72e5410d1b23d391059d477913d2866ce"
     end
   end
 
