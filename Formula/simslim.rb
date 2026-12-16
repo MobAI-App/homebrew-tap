@@ -26,6 +26,16 @@ class Simslim < Formula
     system "go", "build", *std_go_args(ldflags: "-X main.version=#{version}"), "./cmd/simslim"
   end
 
+  service do
+    profile = etc/"simslim.json"
+    args = [opt_bin/"simslim", "watch"]
+    args += ["--profile", profile] if profile.exist?
+
+    run args
+    keep_alive true
+    error_log_path var/"log/simslim.log"
+  end
+
   def caveats
     <<~EOS
       simslim drives iOS simulators, so it needs Xcode with an iOS Simulator
