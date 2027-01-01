@@ -7,13 +7,13 @@
 class Simslim < Formula
   desc "Run more iOS, tvOS, watchOS, and visionOS simulators on one Mac by disabling unneeded background daemons"
   homepage "https://github.com/mobai-app/simslim"
-  url "https://github.com/mobai-app/simslim/archive/refs/tags/v0.19.3.tar.gz"
-  sha256 "e17be9336173d32d2074cfa340e93de1f568b44593efe16f4a538beacf742cbb"
+  url "https://github.com/mobai-app/simslim/archive/refs/tags/v0.19.4.tar.gz"
+  sha256 "eeb6a977e27884559123725cb64963eafbdc7fec7f90325664207dc7c6ddb5d8"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/mobai-app/simslim/releases/download/v0.19.3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "488de66836e0d19d12005964461366822a938d2da763ddc3daa6fbc77aa08933"
+    root_url "https://github.com/mobai-app/simslim/releases/download/v0.19.4"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "f4d30f47831545bb7e916277466fbf5a55eb7ef497bac15bd611a29fd8149705"
   end
 
   depends_on "go" => :build
